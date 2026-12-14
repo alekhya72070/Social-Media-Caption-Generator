@@ -1,4 +1,4 @@
-\[🚀 Live Demo](YOUR\_STREAMLIT\_URL\_HERE)
+\[🚀 Live Demo](https://social-media-caption-generator.streamlit.app/)
 
 
 
